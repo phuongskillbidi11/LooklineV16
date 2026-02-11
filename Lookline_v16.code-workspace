@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "SFTP - r1 plus - /",
+			"uri": "sftp://r1 plus/"
+		}
+	],
+	"settings": {}
+}

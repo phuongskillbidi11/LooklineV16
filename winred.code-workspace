@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "SFTP - intercom - /",
+			"uri": "sftp://intercom/"
+		},
+		{
+			"name": "SFTP - ubuntu 18 - /home/winred/",
+			"uri": "sftp://ubuntu 18/home/winred"
+		}
+	]
+}
